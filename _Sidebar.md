@@ -10,3 +10,5 @@
 
 ### General EME Resources
 
+[Additional EME Information] (https://github.com/USEPA/EPA-Metadata-Editor-3/wiki/EME-Resources)
+
