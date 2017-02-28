@@ -3,7 +3,6 @@
 
 ## EME 3.2.1 Resources
 
-### EME v3.2.1
 [EME Fact Sheet](https://edg.epa.gov/data/Public/OEI/EMEv321Files/EME_FactSheet.pdf)
 
 [What's New in EME v3.2.1 (PDF)](https://edg.epa.gov/data/Public/OEI/EMEv321Files/EME_321_WhatsNew.pdf)
