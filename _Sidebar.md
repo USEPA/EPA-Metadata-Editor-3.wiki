@@ -1,3 +1,6 @@
+## EME 4.0 Releases
+[Download EME 3.2.1](https://github.com/USEPA/EPA-Metadata-Editor-3/releases)
+
 ## EME Resources
 
 ### EME v3.2.1
