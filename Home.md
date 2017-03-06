@@ -4,14 +4,11 @@ The EME is a simple geospatial metadata editor that allows users to create and e
 
 The EME is one of the only FGDC metadata editors that runs in ArcGIS 10 and higher. It can be used as an ArcGIS extension or as a standalone tool and provides ArcGIS users with FGDC synchronization capabilities.
 
-Metadata records created and edited with the EME are fully compatible with the EPA Environmental Dataset Gateway (EDG). The EDG is a web-based metadata portal that enables data consumers to discover, view, and access geospatial and non-geospatial resources (e.g. data, documents, services, and applications) made available by EPA's Program Offices, Regions, and Research Laboratories.
+Metadata records created and edited with the EME are fully compatible with the [Environmental Dataset Gateway](edg.eoa,giv). The EDG is a web-based metadata portal that enables data consumers to discover, view, and access geospatial and non-geospatial resources (e.g. data, documents, services, and applications) made available by EPA's Program Offices, Regions, and Research Laboratories.
 
 In the ongoing effort to bridge the gap between metadata schemas and to satisfy immediate compliancy requirements,
 EPA has released EME v3.2.1 for EPA and federal partner use. EME v3.2.1 is an interim tool that is designed for users to
-edit existing FGDC metadata records (and create new records) so that they comply with OMB’s ODP standard. EME
-v3.2.1 creates metadata that complies with common core standards for mandatory metadata fields and provides a best
-effort at complying with standards for optional fields. EME v3.2.1 contains updates to the following metadata elements
-to ensure ODP compliance:
+edit existing FGDC metadata records (and create new records) so that they comply with OMB’s Project Open Data v1.1 (POD) schema. EMEv3.2.1 creates metadata that complies with Project Open Data standards for mandatory metadata fields and provides a best effort at complying with standards for optional fields. EME v3.2.1 contains updates to the following metadata elements to ensure ODP compliance:
 * Publisher
 * Online Linkages
 * Dataset Constraints: Access
