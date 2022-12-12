@@ -7,7 +7,7 @@
 
 [What's New in EME v3.2.1 (PDF)](https://edg.epa.gov/data/Public/OEI/EMEv321Files/EME_321_WhatsNew.pdf)
 
-[EPA Geospatial Metadata Style Guide using EME 3](https://www.epa.gov/geospatial/epa-geospatial-metadata-style-guide-using-eme-3)
+[EPA Geospatial Metadata Style Guide using EME 3](https://edg.epa.gov/metadata/webhelp/en/gptlv10/inno/pdfs/EME_3_2_1_MetadataGuide_V1.2.pdf)
 
 ## General EME Resources
 
